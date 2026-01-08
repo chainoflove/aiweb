@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人网站 | 开发者 | 设计师 | 创作者</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+
+<body>
+  <!-- 导航栏 -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="#home" class="logo">Jenny的<span>个人空间</span></a>
+      <ul class="nav-menu">
+        <li><a href="#home">首页</a></li>
+        <li><a href="#about">关于我</a></li>
+        <li><a href="#gallery">图片展示</a></li>
+        <li><a href="#projects">作品</a></li>
+        <li><a href="#contact">联系</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 英雄区域 -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="hero-title animate-fade-in">Jenny</h1>
+        <p class="hero-subtitle animate-fade-in-delay">开发者 | 设计师 | 创作者</p>
+        <p class="hero-description animate-fade-in-delay-2">专注于创造美观、实用的数字体验，将想法转化为现实。</p>
+        <a href="#about" class="btn btn-primary animate-fade-in-delay-3">了解更多</a>
+      </div>
+      <a href="#about" class="scroll-indicator">
+        <i class="fas fa-chevron-down"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- 个人图片轮播展示区 -->
+  <section id="gallery" class="gallery-section">
+    <div class="container">
+      <h2 class="section-title">个人图片展示</h2>
+      <p class="section-subtitle">生活、工作与创作瞬间</p>
+
+      <div class="swiper gallery-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide gallery-slide">
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80"
+              alt="工作场景 - 编程开发" loading="lazy">
+            <div class="slide-caption">
+              <h3>工作场景</h3>
+              <p>专注于代码创作与问题解决</p>
+            </div>
+          </div>
+          <div class="swiper-slide gallery-slide">
+            <img
+              src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80"
+              alt="项目讨论 - 团队协作" loading="lazy">
+            <div class="slide-caption">
+              <h3>团队协作</h3>
+              <p>与团队共同探讨项目方案</p>
+            </div>
+          </div>
+          <div class="swiper-slide gallery-slide">
+            <img
+              src="https://images.unsplash.com/photo-1545235617-9465d2a55698?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80"
+              alt="设计工作 - UI/UX设计" loading="lazy">
+            <div class="slide-caption">
+              <h3>设计工作</h3>
+              <p>精心打磨用户界面与体验</p>
+            </div>
+          </div>
+          <div class="swiper-slide gallery-slide">
+            <img
+              src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80"
+              alt="户外活动 - 灵感来源" loading="lazy">
+            <div class="slide-caption">
+              <h3>户外活动</h3>
+              <p>从自然中获取创作灵感</p>
+            </div>
+          </div>
+          <div class="swiper-slide gallery-slide">
+            <img
+              src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80"
+              alt="技术分享 - 知识交流" loading="lazy">
+            <div class="slide-caption">
+              <h3>技术分享</h3>
+              <p>在技术会议上分享经验</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 轮播导航 -->
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination"></div>
+
+        <!-- 全屏查看按钮 -->
+        <div class="fullscreen-toggle">
+          <i class="fas fa-expand"></i>
+        </div>
+      </div>
+
+      <div class="gallery-controls">
+        <button class="btn btn-secondary auto-play-toggle">
+          <i class="fas fa-pause"></i> 暂停自动播放
+        </button>
+        <button class="btn btn-outline download-btn">
+          <i class="fas fa-download"></i> 下载图片集
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于我/技能展示区 -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <h2 class="section-title">关于我</h2>
+      <p class="section-subtitle">热情、技能与专业经验</p>
+
+      <div class="about-content">
+        <div class="about-text">
+          <h3>个人简介</h3>
+          <p>我是一名全栈开发者兼UI/UX设计师，拥有超过5年的数字产品开发经验。我热衷于通过代码和设计创造有意义的用户体验。</p>
+          <p>我的工作涵盖了从概念构思、原型设计到最终产品实现的完整流程。我相信好的设计不仅仅是美观，更重要的是解决实际问题。</p>
+          <p>在技术方面，我不断学习新技术和最佳实践，确保交付高质量、可维护的代码。在个人时间，我喜欢摄影、徒步旅行和参加技术社区活动。</p>
+
+          <div class="experience">
+            <div class="exp-item">
+              <h4><i class="fas fa-briefcase"></i> 工作经验</h4>
+              <p>5+ 年全栈开发经验</p>
+            </div>
+            <div class="exp-item">
+              <h4><i class="fas fa-project-diagram"></i> 完成项目</h4>
+              <p>30+ 个成功交付项目</p>
+            </div>
+            <div class="exp-item">
+              <h4><i class="fas fa-users"></i> 团队协作</h4>
+              <p>与50+ 客户和团队合作</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills">
+          <h3>技能专长</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML/CSS</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">Vue.js</span>
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">Spring Boot</span>
+            <span class="skill-tag">Spring Cloud</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">Python</span>
+            <!-- <span class="skill-tag">UI/UX设计</span> -->
+            <span class="skill-tag">响应式设计</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">Webpack</span>
+            <!-- <span class="skill-tag">MongoDB</span> -->
+            <span class="skill-tag">Docker</span>
+          </div>
+
+          <div class="skill-bars">
+            <div class="skill-bar">
+              <div class="skill-info">
+                <span>前端开发</span>
+                <span>95%</span>
+              </div>
+              <div class="skill-progress">
+                <div class="progress-fill" style="width: 95%"></div>
+              </div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-info">
+                <span>后端开发</span>
+                <span>90%</span>
+              </div>
+              <div class="skill-progress">
+                <div class="progress-fill" style="width: 90%"></div>
+              </div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-info">
+                <span>AI开发</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-progress">
+                <div class="progress-fill" style="width: 85%"></div>
+              </div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-info">
+                <span>项目管理</span>
+                <span>80%</span>
+              </div>
+              <div class="skill-progress">
+                <div class="progress-fill" style="width: 80%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 项目/作品展示区 -->
+  <section id="projects" class="projects-section">
+    <div class="container">
+      <h2 class="section-title">我的作品</h2>
+      <p class="section-subtitle">精选项目展示</p>
+
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-image">
+            <img
+              src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="电商平台项目" loading="lazy">
+            <div class="project-overlay">
+              <a href="#" class="project-link">查看详情</a>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>全栈电商平台</h3>
+            <p>一个完整的电子商务解决方案，包含用户管理、商品展示、购物车和支付功能。</p>
+            <div class="project-tags">
+              <span>React</span>
+              <span>Node.js</span>
+              <span>MongoDB</span>
+              <span>Stripe</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">
+            <img
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="数据分析仪表板" loading="lazy">
+            <div class="project-overlay">
+              <a href="#" class="project-link">查看详情</a>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>数据分析仪表板</h3>
+            <p>交互式数据可视化平台，支持实时数据更新和自定义报表生成。</p>
+            <div class="project-tags">
+              <span>Vue.js</span>
+              <span>D3.js</span>
+              <span>Python</span>
+              <span>FastAPI</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">
+            <img
+              src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="移动应用设计" loading="lazy">
+            <div class="project-overlay">
+              <a href="#" class="project-link">查看详情</a>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>健康管理移动应用</h3>
+            <p>UI/UX设计项目，专注于创建直观的健康追踪和健身指导应用界面。</p>
+            <div class="project-tags">
+              <span>Figma</span>
+              <span>Adobe XD</span>
+              <span>React Native</span>
+              <span>Firebase</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image">
+            <img
+              src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+              alt="企业网站设计" loading="lazy">
+            <div class="project-overlay">
+              <a href="#" class="project-link">查看详情</a>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>企业品牌网站</h3>
+            <p>响应式企业网站，强调品牌形象和产品展示，优化SEO和用户体验。</p>
+            <div class="project-tags">
+              <span>HTML/CSS</span>
+              <span>JavaScript</span>
+              <span>WordPress</span>
+              <span>SEO</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 底部微信公众号链接区域 -->
+  <section id="contact" class="wechat-section">
+    <div class="container">
+      <h2 class="section-title">关注我的微信公众号</h2>
+      <p class="section-subtitle">获取最新技术分享与项目更新</p>
+
+      <div class="wechat-content">
+        <div class="qrcode-container">
+          <div class="qrcode-card">
+            <div class="qrcode-image">
+              <img
+                src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://weixin.qq.com/r/example-wechat"
+                alt="微信公众号二维码 - 扫描关注获取最新技术分享" loading="lazy">
+              <div class="qrcode-overlay">
+                <a href="#" class="download-qr">下载高清二维码</a>
+              </div>
+            </div>
+            <div class="qrcode-info">
+              <h3>技术创意空间</h3>
+              <p>分享前端开发、UI设计、技术趋势和创意想法</p>
+              <button class="btn btn-wechat">
+                <i class="fab fa-weixin"></i> 微信内关注
+              </button>
+            </div>
+          </div>
+
+          <div class="qrcode-instructions">
+            <h4><i class="fas fa-mobile-alt"></i> 如何关注</h4>
+            <ol>
+              <li>打开微信，点击右上角"+"</li>
+              <li>选择"扫一扫"功能</li>
+              <li>将摄像头对准上方二维码</li>
+              <li>点击关注公众号</li>
+            </ol>
+            <p class="tip"><i class="fas fa-lightbulb"></i> 提示：在微信内长按二维码图片也可识别</p>
+          </div>
+        </div>
+
+        <div class="contact-info">
+          <h3>其他联系方式</h3>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Twitter">
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Blog">
+              <i class="fas fa-blog"></i>
+            </a>
+          </div>
+
+          <div class="contact-details">
+            <p><i class="fas fa-envelope"></i> contact@example.com</p>
+            <p><i class="fas fa-phone"></i> +86 138 0000 0000</p>
+            <p><i class="fas fa-map-marker-alt"></i> 中国，北京</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <a href="#home" class="logo">个人<span>网站</span></a>
+            <p>创造数字体验，连接技术与设计</p>
+          </div>
+
+          <div class="footer-links">
+            <h4>快速链接</h4>
+            <ul>
+              <li><a href="#home">首页</a></li>
+              <li><a href="#about">关于我</a></li>
+              <li><a href="#gallery">图片展示</a></li>
+              <li><a href="#projects">作品</a></li>
+              <li><a href="#contact">联系</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links">
+            <h4>服务</h4>
+            <ul>
+              <li><a href="#">网站开发</a></li>
+              <li><a href="#">UI/UX设计</a></li>
+              <li><a href="#">移动应用</a></li>
+              <li><a href="#">技术咨询</a></li>
+              <li><a href="#">品牌设计</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links">
+            <h4>资源</h4>
+            <ul>
+              <li><a href="#">技术博客</a></li>
+              <li><a href="#">设计资源</a></li>
+              <li><a href="#">开源项目</a></li>
+              <li><a href="#">学习指南</a></li>
+              <li><a href="#">工具推荐</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="copyright">
+          <p>&copy; 2024 个人网站. 保留所有权利. | 设计: 张三 | 技术支持: HTML5, CSS3, JavaScript</p>
+          <p>本网站使用 Unsplash 图片和 Font Awesome 图标</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <a href="#home" class="back-to-top" id="backToTop">
+      <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <!-- 全屏图片模态框 -->
+    <div class="fullscreen-modal" id="fullscreenModal">
+      <button class="close-modal" id="closeModal">&times;</button>
+      <img src="" alt="全屏图片" id="modalImage">
+    </div>
+  </section>
+
+  <!-- JavaScript 文件 -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
